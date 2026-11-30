@@ -1,72 +1,72 @@
 {
   "title": "每日美股市场晨报",
-  "date": "2026-11-27",
-  "generated_at": "2026-11-27T09:23:12",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T09:23:28",
   "indices": [
     {
       "name": "纳斯达克100",
       "ticker": "^NDX",
-      "open": 25309.61,
-      "close": 26046.9,
-      "high": 26081.65,
-      "low": 24970.66,
-      "change_pct": -0.64,
-      "change_5d": -3.94,
-      "change_mtd": -6.94,
-      "date": "2026-11-25",
+      "open": 26479.97,
+      "close": 26726.39,
+      "high": 26757.2,
+      "low": 26166.87,
+      "change_pct": 2.61,
+      "change_5d": 0.79,
+      "change_mtd": -4.51,
+      "date": "2026-11-27",
       "error": ""
     },
     {
       "name": "标普500",
       "ticker": "^GSPC",
-      "open": 7060.33,
-      "close": 7182.78,
-      "high": 7199.31,
-      "low": 6970.11,
-      "change_pct": -0.25,
-      "change_5d": -1.92,
-      "change_mtd": -4.76,
-      "date": "2026-11-25",
+      "open": 7262.61,
+      "close": 7297.49,
+      "high": 7304.1,
+      "low": 7211.46,
+      "change_pct": 1.6,
+      "change_5d": 1.7,
+      "change_mtd": -3.23,
+      "date": "2026-11-27",
       "error": ""
     },
     {
       "name": "道琼斯工业指数",
       "ticker": "^DJI",
-      "open": 49469.86,
-      "close": 50182.95,
-      "high": 50395.24,
-      "low": 48913.74,
-      "change_pct": 0.33,
-      "change_5d": -0.03,
-      "change_mtd": -3.46,
-      "date": "2026-11-25",
+      "open": 50458.86,
+      "close": 50774.94,
+      "high": 50830.19,
+      "low": 50398.29,
+      "change_pct": 1.18,
+      "change_5d": 3.42,
+      "change_mtd": -2.33,
+      "date": "2026-11-27",
       "error": ""
     }
   ],
   "top_news": [
     {
-      "title": "Iran warns on Gulf military presence as South Korea readies expanded naval role - Reuters",
-      "summary": "Iran warns on Gulf military presence as South Korea readies expanded naval role ",
+      "title": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
+      "summary": "Jensen Huang's return sparked a fleeting AI rally, but persistent market volatil",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Trump says Wednesday's market had him briefly 'concerned' before stocks recovered - Reuters",
-      "summary": "Trump says Wednesday's market had him briefly 'concerned' before stocks recovere",
+      "title": "Top 10 things to watch in the stock market on Black Friday",
+      "summary": "Stocks are on pace for a record Black Friday as Anthropic tries to regain its IP",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "EXCLUSIVE: US pushed Venezuela, Iraq to consider leaving OPEC, sources say - Reuters",
-      "summary": "EXCLUSIVE: US pushed Venezuela, Iraq to consider leaving OPEC, sources say  Reut",
+      "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+      "summary": "A couple of things happened that should make you think twice about the doom and ",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     }
   ],
   "market_overview": {
-    "advancers": 1,
-    "decliners": 2,
-    "sentiment": "整体市场情绪偏谨慎。"
+    "advancers": 3,
+    "decliners": 0,
+    "sentiment": "整体市场情绪偏积极。"
   },
   "sources": [
     "Yahoo Finance",
