@@ -1,72 +1,72 @@
 {
   "title": "每日美股市场晨报",
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T22:20:16",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-04T01:41:14",
   "indices": [
     {
       "name": "纳斯达克100",
       "ticker": "^NDX",
-      "open": 27374.31,
-      "close": 27367.55,
-      "high": 27511.23,
-      "low": 27202.12,
-      "change_pct": -0.57,
-      "change_5d": 4.4,
-      "change_mtd": -0.57,
-      "date": "2026-12-02",
+      "open": 27307.98,
+      "close": 27610.99,
+      "high": 27747.08,
+      "low": 27260.34,
+      "change_pct": 0.89,
+      "change_5d": 6.0,
+      "change_mtd": 0.32,
+      "date": "2026-12-03",
       "error": ""
     },
     {
       "name": "标普500",
       "ticker": "^GSPC",
-      "open": 7390.68,
-      "close": 7401.26,
-      "high": 7427.36,
-      "low": 7381.75,
-      "change_pct": -0.04,
-      "change_5d": 2.78,
-      "change_mtd": -0.04,
-      "date": "2026-12-02",
+      "open": 7356.76,
+      "close": 7405.98,
+      "high": 7421.78,
+      "low": 7345.47,
+      "change_pct": 0.06,
+      "change_5d": 3.11,
+      "change_mtd": 0.02,
+      "date": "2026-12-03",
       "error": ""
     },
     {
       "name": "道琼斯工业指数",
       "ticker": "^DJI",
-      "open": 50952.09,
-      "close": 51257.32,
-      "high": 51429.33,
-      "low": 50952.09,
-      "change_pct": 0.63,
-      "change_5d": 2.48,
-      "change_mtd": 0.63,
-      "date": "2026-12-02",
+      "open": 50853.1,
+      "close": 51156.87,
+      "high": 51245.97,
+      "low": 50736.04,
+      "change_pct": -0.2,
+      "change_5d": 1.94,
+      "change_mtd": 0.43,
+      "date": "2026-12-03",
       "error": ""
     }
   ],
   "top_news": [
     {
-      "title": "Indian shares extend losses as high crude, US yields intensify profit-taking - Reuters",
-      "summary": "Indian shares extend losses as high crude, US yields intensify profit-taking  Re",
+      "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Stre",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions - Reuters",
-      "summary": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Lim",
+      "title": "COMMENTARY: Gulf energy giants head overseas to hedge Iran war risks - Reuters",
+      "summary": "COMMENTARY: Gulf energy giants head overseas to hedge Iran war risks  Reuters",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Nvidia has told US government it will cooperate with investigations, Rubio says - Reuters",
-      "summary": "Nvidia has told US government it will cooperate with investigations, Rubio says ",
+      "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters",
+      "summary": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     }
   ],
   "market_overview": {
-    "advancers": 1,
-    "decliners": 2,
-    "sentiment": "整体市场情绪偏谨慎。"
+    "advancers": 2,
+    "decliners": 1,
+    "sentiment": "整体市场情绪偏积极。"
   },
   "sources": [
     "Yahoo Finance",
