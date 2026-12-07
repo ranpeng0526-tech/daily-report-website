@@ -1,72 +1,72 @@
 {
   "title": "每日美股市场晨报",
-  "date": "2026-12-03",
-  "generated_at": "2026-12-04T01:41:14",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T09:22:45",
   "indices": [
     {
       "name": "纳斯达克100",
       "ticker": "^NDX",
-      "open": 27307.98,
-      "close": 27610.99,
-      "high": 27747.08,
-      "low": 27260.34,
-      "change_pct": 0.89,
-      "change_5d": 6.0,
-      "change_mtd": 0.32,
-      "date": "2026-12-03",
+      "open": 27119.58,
+      "close": 26895.39,
+      "high": 27274.09,
+      "low": 26791.54,
+      "change_pct": -2.59,
+      "change_5d": 0.63,
+      "change_mtd": -2.28,
+      "date": "2026-12-04",
       "error": ""
     },
     {
       "name": "标普500",
       "ticker": "^GSPC",
-      "open": 7356.76,
-      "close": 7405.98,
-      "high": 7421.78,
-      "low": 7345.47,
-      "change_pct": 0.06,
-      "change_5d": 3.11,
-      "change_mtd": 0.02,
-      "date": "2026-12-03",
+      "open": 7351.69,
+      "close": 7297.07,
+      "high": 7372.14,
+      "low": 7269.2,
+      "change_pct": -1.47,
+      "change_5d": -0.01,
+      "change_mtd": -1.45,
+      "date": "2026-12-04",
       "error": ""
     },
     {
       "name": "道琼斯工业指数",
       "ticker": "^DJI",
-      "open": 50853.1,
-      "close": 51156.87,
-      "high": 51245.97,
-      "low": 50736.04,
-      "change_pct": -0.2,
-      "change_5d": 1.94,
-      "change_mtd": 0.43,
-      "date": "2026-12-03",
+      "open": 51143.43,
+      "close": 50760.79,
+      "high": 51372.54,
+      "low": 50641.45,
+      "change_pct": -0.77,
+      "change_5d": -0.03,
+      "change_mtd": -0.34,
+      "date": "2026-12-04",
       "error": ""
     }
   ],
   "top_news": [
     {
-      "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-      "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Stre",
+      "title": "Taiwan working with US to investigate transshipment of AI servers to China - Reuters",
+      "summary": "Taiwan working with US to investigate transshipment of AI servers to China  Reut",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "COMMENTARY: Gulf energy giants head overseas to hedge Iran war risks - Reuters",
-      "summary": "COMMENTARY: Gulf energy giants head overseas to hedge Iran war risks  Reuters",
+      "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
+      "summary": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work  Reuters",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters",
-      "summary": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker",
+      "title": "Shares slip in Asia, Nvidia reporting deadline looms - Reuters",
+      "summary": "Shares slip in Asia, Nvidia reporting deadline looms  Reuters",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     }
   ],
   "market_overview": {
-    "advancers": 2,
-    "decliners": 1,
-    "sentiment": "整体市场情绪偏积极。"
+    "advancers": 0,
+    "decliners": 3,
+    "sentiment": "整体市场情绪偏谨慎。"
   },
   "sources": [
     "Yahoo Finance",
