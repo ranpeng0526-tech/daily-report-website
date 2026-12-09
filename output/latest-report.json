@@ -1,72 +1,72 @@
 {
   "title": "每日美股市场晨报",
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T11:35:25",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T12:17:09",
   "indices": [
     {
       "name": "纳斯达克100",
       "ticker": "^NDX",
-      "open": 26565.42,
-      "close": 26454.18,
-      "high": 26635.73,
-      "low": 26342.65,
-      "change_pct": -1.64,
-      "change_5d": -2.26,
-      "change_mtd": -3.89,
-      "date": "2026-12-07",
+      "open": 26560.38,
+      "close": 26691.38,
+      "high": 26785.72,
+      "low": 26456.17,
+      "change_pct": 0.9,
+      "change_5d": -3.02,
+      "change_mtd": -3.02,
+      "date": "2026-12-08",
       "error": ""
     },
     {
       "name": "标普500",
       "ticker": "^GSPC",
-      "open": 7259.1,
-      "close": 7222.54,
-      "high": 7265.63,
-      "low": 7200.67,
-      "change_pct": -1.02,
-      "change_5d": -1.66,
-      "change_mtd": -2.45,
-      "date": "2026-12-07",
+      "open": 7235.29,
+      "close": 7257.08,
+      "high": 7270.1,
+      "low": 7204.89,
+      "change_pct": 0.48,
+      "change_5d": -1.99,
+      "change_mtd": -1.99,
+      "date": "2026-12-08",
       "error": ""
     },
     {
       "name": "道琼斯工业指数",
       "ticker": "^DJI",
-      "open": 50808.52,
-      "close": 50420.61,
-      "high": 50905.92,
-      "low": 50322.21,
-      "change_pct": -0.67,
-      "change_5d": -0.79,
-      "change_mtd": -1.01,
-      "date": "2026-12-07",
+      "open": 50448.94,
+      "close": 50738.8,
+      "high": 50771.34,
+      "low": 50262.12,
+      "change_pct": 0.63,
+      "change_5d": -0.39,
+      "change_mtd": -0.39,
+      "date": "2026-12-08",
       "error": ""
     }
   ],
   "top_news": [
     {
-      "title": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' - Reuters",
-      "summary": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme'  Re",
+      "title": "Oil prices little changed amid US crude stocks rise, shipping risks - Reuters",
+      "summary": "Oil prices little changed amid US crude stocks rise, shipping risks  Reuters",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Takeaways from Nvidia lawyer's testimony on China chip sales - Reuters",
-      "summary": "Takeaways from Nvidia lawyer's testimony on China chip sales  Reuters",
+      "title": "Global stocks steady ahead of Fed, AI jitters persist - Reuters",
+      "summary": "Global stocks steady ahead of Fed, AI jitters persist  Reuters",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
-      "summary": "As shutdown approaches, US House and Senate split over how to keep federal agenc",
+      "title": "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
+      "summary": "China's producer price inflation eases in November amid lower oil prices, soft d",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     }
   ],
   "market_overview": {
-    "advancers": 0,
-    "decliners": 3,
-    "sentiment": "整体市场情绪偏谨慎。"
+    "advancers": 3,
+    "decliners": 0,
+    "sentiment": "整体市场情绪偏积极。"
   },
   "sources": [
     "Yahoo Finance",
