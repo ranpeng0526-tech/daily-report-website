@@ -1,72 +1,72 @@
 {
   "title": "每日美股市场晨报",
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T12:17:09",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T14:59:22",
   "indices": [
     {
       "name": "纳斯达克100",
       "ticker": "^NDX",
-      "open": 26560.38,
-      "close": 26691.38,
-      "high": 26785.72,
-      "low": 26456.17,
-      "change_pct": 0.9,
-      "change_5d": -3.02,
-      "change_mtd": -3.02,
-      "date": "2026-12-08",
+      "open": 26588.46,
+      "close": 26875.67,
+      "high": 26995.0,
+      "low": 26588.46,
+      "change_pct": 0.09,
+      "change_5d": -2.66,
+      "change_mtd": -2.35,
+      "date": "2026-12-10",
       "error": ""
     },
     {
       "name": "标普500",
       "ticker": "^GSPC",
-      "open": 7235.29,
-      "close": 7257.08,
-      "high": 7270.1,
-      "low": 7204.89,
-      "change_pct": 0.48,
-      "change_5d": -1.99,
-      "change_mtd": -1.99,
-      "date": "2026-12-08",
+      "open": 7206.08,
+      "close": 7225.82,
+      "high": 7266.13,
+      "low": 7188.84,
+      "change_pct": -0.44,
+      "change_5d": -2.43,
+      "change_mtd": -2.41,
+      "date": "2026-12-10",
       "error": ""
     },
     {
       "name": "道琼斯工业指数",
       "ticker": "^DJI",
-      "open": 50448.94,
-      "close": 50738.8,
-      "high": 50771.34,
-      "low": 50262.12,
-      "change_pct": 0.63,
-      "change_5d": -0.39,
-      "change_mtd": -0.39,
-      "date": "2026-12-08",
+      "open": 50310.74,
+      "close": 50068.91,
+      "high": 50480.35,
+      "low": 50059.5,
+      "change_pct": -1.31,
+      "change_5d": -2.13,
+      "change_mtd": -1.7,
+      "date": "2026-12-10",
       "error": ""
     }
   ],
   "top_news": [
     {
-      "title": "Oil prices little changed amid US crude stocks rise, shipping risks - Reuters",
-      "summary": "Oil prices little changed amid US crude stocks rise, shipping risks  Reuters",
+      "title": "US House votes to avert shutdown as Senate fails to advance its own package - Reuters",
+      "summary": "US House votes to avert shutdown as Senate fails to advance its own package  Reu",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Global stocks steady ahead of Fed, AI jitters persist - Reuters",
-      "summary": "Global stocks steady ahead of Fed, AI jitters persist  Reuters",
+      "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
+      "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel f",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
-      "summary": "China's producer price inflation eases in November amid lower oil prices, soft d",
+      "title": "Gold falls after 3-week peak as Fed's hawkish outlook dents appeal - Reuters",
+      "summary": "Gold falls after 3-week peak as Fed's hawkish outlook dents appeal  Reuters",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     }
   ],
   "market_overview": {
-    "advancers": 3,
-    "decliners": 0,
-    "sentiment": "整体市场情绪偏积极。"
+    "advancers": 1,
+    "decliners": 2,
+    "sentiment": "整体市场情绪偏谨慎。"
   },
   "sources": [
     "Yahoo Finance",
