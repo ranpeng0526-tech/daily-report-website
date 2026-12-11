@@ -1,72 +1,72 @@
 {
   "title": "每日美股市场晨报",
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T14:59:22",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T16:01:08",
   "indices": [
     {
       "name": "纳斯达克100",
       "ticker": "^NDX",
-      "open": 26588.46,
-      "close": 26875.67,
-      "high": 26995.0,
-      "low": 26588.46,
-      "change_pct": 0.09,
-      "change_5d": -2.66,
-      "change_mtd": -2.35,
-      "date": "2026-12-10",
+      "open": 26015.51,
+      "close": 26305.88,
+      "high": 26315.96,
+      "low": 25946.83,
+      "change_pct": 1.25,
+      "change_5d": -2.19,
+      "change_mtd": -4.42,
+      "date": "2026-12-11",
       "error": ""
     },
     {
       "name": "标普500",
       "ticker": "^GSPC",
-      "open": 7206.08,
-      "close": 7225.82,
-      "high": 7266.13,
-      "low": 7188.84,
-      "change_pct": -0.44,
-      "change_5d": -2.43,
-      "change_mtd": -2.41,
-      "date": "2026-12-10",
+      "open": 7035.73,
+      "close": 7090.64,
+      "high": 7094.6,
+      "low": 7029.13,
+      "change_pct": 0.63,
+      "change_5d": -2.83,
+      "change_mtd": -4.23,
+      "date": "2026-12-11",
       "error": ""
     },
     {
       "name": "道琼斯工业指数",
       "ticker": "^DJI",
-      "open": 50310.74,
-      "close": 50068.91,
-      "high": 50480.35,
-      "low": 50059.5,
-      "change_pct": -1.31,
-      "change_5d": -2.13,
-      "change_mtd": -1.7,
-      "date": "2026-12-10",
+      "open": 48968.95,
+      "close": 49359.74,
+      "high": 49401.42,
+      "low": 48968.95,
+      "change_pct": 0.43,
+      "change_5d": -2.76,
+      "change_mtd": -3.09,
+      "date": "2026-12-11",
       "error": ""
     }
   ],
   "top_news": [
     {
-      "title": "US House votes to avert shutdown as Senate fails to advance its own package - Reuters",
-      "summary": "US House votes to avert shutdown as Senate fails to advance its own package  Reu",
+      "title": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+      "summary": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster  Reuter",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
-      "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel f",
+      "title": "Indian rupee gains on week as oil prices drop, AI worries draw foreign flows - Reuters",
+      "summary": "Indian rupee gains on week as oil prices drop, AI worries draw foreign flows  Re",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Gold falls after 3-week peak as Fed's hawkish outlook dents appeal - Reuters",
-      "summary": "Gold falls after 3-week peak as Fed's hawkish outlook dents appeal  Reuters",
+      "title": "Dollar set for seventh consecutive weekly rise as investors sour on AI trade - Reuters",
+      "summary": "Dollar set for seventh consecutive weekly rise as investors sour on AI trade  Re",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     }
   ],
   "market_overview": {
-    "advancers": 1,
-    "decliners": 2,
-    "sentiment": "整体市场情绪偏谨慎。"
+    "advancers": 3,
+    "decliners": 0,
+    "sentiment": "整体市场情绪偏积极。"
   },
   "sources": [
     "Yahoo Finance",
