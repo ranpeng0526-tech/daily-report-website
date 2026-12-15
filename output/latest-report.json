@@ -1,72 +1,72 @@
 {
   "title": "每日美股市场晨报",
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T15:12:15",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T19:58:44",
   "indices": [
     {
       "name": "纳斯达克100",
       "ticker": "^NDX",
-      "open": 26348.99,
-      "close": 26599.46,
-      "high": 26700.72,
-      "low": 26343.66,
-      "change_pct": 1.09,
-      "change_5d": 0.55,
-      "change_mtd": -3.36,
-      "date": "2026-12-14",
+      "open": 26196.82,
+      "close": 25924.82,
+      "high": 26245.02,
+      "low": 25864.16,
+      "change_pct": -0.1,
+      "change_5d": -2.87,
+      "change_mtd": -5.81,
+      "date": "2026-12-15",
       "error": ""
     },
     {
       "name": "标普500",
       "ticker": "^GSPC",
-      "open": 7081.46,
-      "close": 7111.72,
-      "high": 7126.6,
-      "low": 7077.31,
-      "change_pct": 0.64,
-      "change_5d": -1.53,
-      "change_mtd": -3.95,
-      "date": "2026-12-14",
+      "open": 7019.08,
+      "close": 6937.08,
+      "high": 7025.14,
+      "low": 6920.85,
+      "change_pct": -0.68,
+      "change_5d": -4.41,
+      "change_mtd": -6.31,
+      "date": "2026-12-15",
       "error": ""
     },
     {
       "name": "道琼斯工业指数",
       "ticker": "^DJI",
-      "open": 49018.96,
-      "close": 49106.81,
-      "high": 49121.58,
-      "low": 48908.99,
-      "change_pct": 0.23,
-      "change_5d": -2.61,
-      "change_mtd": -3.59,
-      "date": "2026-12-14",
+      "open": 48584.2,
+      "close": 47925.84,
+      "high": 48714.05,
+      "low": 47805.42,
+      "change_pct": -1.18,
+      "change_5d": -5.54,
+      "change_mtd": -5.91,
+      "date": "2026-12-15",
       "error": ""
     }
   ],
   "top_news": [
     {
-      "title": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister - Reuters",
-      "summary": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi d",
+      "title": "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated) - Reuters",
+      "summary": "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated)  Reut",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
-      "summary": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About",
+      "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+      "summary": "Why everything in the stock market eventually ends up in a boring place... and i",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Trump gathers world leaders in south Florida for G20 summit - Reuters",
-      "summary": "Trump gathers world leaders in south Florida for G20 summit  Reuters",
+      "title": "US tech CEOs attend Trump G20 dinner but Jensen Huang not attending - Reuters",
+      "summary": "US tech CEOs attend Trump G20 dinner but Jensen Huang not attending  Reuters",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     }
   ],
   "market_overview": {
-    "advancers": 3,
-    "decliners": 0,
-    "sentiment": "整体市场情绪偏积极。"
+    "advancers": 0,
+    "decliners": 3,
+    "sentiment": "整体市场情绪偏谨慎。"
   },
   "sources": [
     "Yahoo Finance",
