@@ -1,72 +1,72 @@
 {
   "title": "每日美股市场晨报",
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T19:58:44",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T12:01:44",
   "indices": [
     {
       "name": "纳斯达克100",
       "ticker": "^NDX",
-      "open": 26196.82,
-      "close": 25924.82,
-      "high": 26245.02,
-      "low": 25864.16,
-      "change_pct": -0.1,
-      "change_5d": -2.87,
-      "change_mtd": -5.81,
+      "open": NaN,
+      "close": NaN,
+      "high": NaN,
+      "low": NaN,
+      "change_pct": NaN,
+      "change_5d": NaN,
+      "change_mtd": NaN,
       "date": "2026-12-15",
       "error": ""
     },
     {
       "name": "标普500",
       "ticker": "^GSPC",
-      "open": 7019.08,
-      "close": 6937.08,
-      "high": 7025.14,
-      "low": 6920.85,
-      "change_pct": -0.68,
-      "change_5d": -4.41,
-      "change_mtd": -6.31,
+      "open": NaN,
+      "close": NaN,
+      "high": NaN,
+      "low": NaN,
+      "change_pct": NaN,
+      "change_5d": NaN,
+      "change_mtd": NaN,
       "date": "2026-12-15",
       "error": ""
     },
     {
       "name": "道琼斯工业指数",
       "ticker": "^DJI",
-      "open": 48584.2,
-      "close": 47925.84,
-      "high": 48714.05,
-      "low": 47805.42,
-      "change_pct": -1.18,
-      "change_5d": -5.54,
-      "change_mtd": -5.91,
+      "open": NaN,
+      "close": NaN,
+      "high": NaN,
+      "low": NaN,
+      "change_pct": NaN,
+      "change_5d": NaN,
+      "change_mtd": NaN,
       "date": "2026-12-15",
       "error": ""
     }
   ],
   "top_news": [
     {
-      "title": "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated) - Reuters",
-      "summary": "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated)  Reut",
+      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
-      "summary": "Why everything in the stock market eventually ends up in a boring place... and i",
+      "title": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh - Reuters",
+      "summary": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyad",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "US tech CEOs attend Trump G20 dinner but Jensen Huang not attending - Reuters",
-      "summary": "US tech CEOs attend Trump G20 dinner but Jensen Huang not attending  Reuters",
+      "title": "World leaders chart own course, expose rifts with Trump at G20 - Reuters",
+      "summary": "World leaders chart own course, expose rifts with Trump at G20  Reuters",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     }
   ],
   "market_overview": {
     "advancers": 0,
-    "decliners": 3,
-    "sentiment": "整体市场情绪偏谨慎。"
+    "decliners": 0,
+    "sentiment": "市场涨跌互现，表现分化。"
   },
   "sources": [
     "Yahoo Finance",
