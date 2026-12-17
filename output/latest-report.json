@@ -1,72 +1,72 @@
 {
   "title": "每日美股市场晨报",
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T12:01:44",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:50:48",
   "indices": [
     {
       "name": "纳斯达克100",
       "ticker": "^NDX",
-      "open": NaN,
-      "close": NaN,
-      "high": NaN,
-      "low": NaN,
-      "change_pct": NaN,
-      "change_5d": NaN,
-      "change_mtd": NaN,
-      "date": "2026-12-15",
+      "open": 26119.1,
+      "close": 26252.68,
+      "high": 26359.29,
+      "low": 25786.48,
+      "change_pct": 2.04,
+      "change_5d": -2.23,
+      "change_mtd": -4.62,
+      "date": "2026-12-16",
       "error": ""
     },
     {
       "name": "标普500",
       "ticker": "^GSPC",
-      "open": NaN,
-      "close": NaN,
-      "high": NaN,
-      "low": NaN,
-      "change_pct": NaN,
-      "change_5d": NaN,
-      "change_mtd": NaN,
-      "date": "2026-12-15",
+      "open": 6929.51,
+      "close": 6974.08,
+      "high": 6993.77,
+      "low": 6885.91,
+      "change_pct": 1.17,
+      "change_5d": -3.91,
+      "change_mtd": -5.81,
+      "date": "2026-12-16",
       "error": ""
     },
     {
       "name": "道琼斯工业指数",
       "ticker": "^DJI",
-      "open": NaN,
-      "close": NaN,
-      "high": NaN,
-      "low": NaN,
-      "change_pct": NaN,
-      "change_5d": NaN,
-      "change_mtd": NaN,
-      "date": "2026-12-15",
+      "open": 47767.64,
+      "close": 47916.42,
+      "high": 48094.78,
+      "low": 47513.97,
+      "change_pct": 0.43,
+      "change_5d": -5.56,
+      "change_mtd": -5.93,
+      "date": "2026-12-16",
       "error": ""
     }
   ],
   "top_news": [
     {
-      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-      "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI",
+      "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+      "summary": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce unc",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh - Reuters",
-      "summary": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyad",
+      "title": "Bank of England set to raise rates even as slowdown signs gather - Reuters",
+      "summary": "Bank of England set to raise rates even as slowdown signs gather  Reuters",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "World leaders chart own course, expose rifts with Trump at G20 - Reuters",
-      "summary": "World leaders chart own course, expose rifts with Trump at G20  Reuters",
+      "title": "US House rejects defense policy bill, raising concern it may fail for the first time - Reuters",
+      "summary": "US House rejects defense policy bill, raising concern it may fail for the first ",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     }
   ],
   "market_overview": {
-    "advancers": 0,
+    "advancers": 3,
     "decliners": 0,
-    "sentiment": "市场涨跌互现，表现分化。"
+    "sentiment": "整体市场情绪偏积极。"
   },
   "sources": [
     "Yahoo Finance",
