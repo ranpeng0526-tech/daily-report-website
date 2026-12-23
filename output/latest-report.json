@@ -1,72 +1,72 @@
 {
   "title": "每日美股市场晨报",
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T07:15:53",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:51:08",
   "indices": [
     {
       "name": "纳斯达克100",
       "ticker": "^NDX",
-      "open": 27916.17,
-      "close": 27897.92,
-      "high": 28038.6,
-      "low": 27682.31,
-      "change_pct": 0.26,
-      "change_5d": 7.5,
-      "change_mtd": 1.36,
-      "date": "2026-12-21",
+      "open": NaN,
+      "close": NaN,
+      "high": NaN,
+      "low": NaN,
+      "change_pct": NaN,
+      "change_5d": NaN,
+      "change_mtd": NaN,
+      "date": "2026-12-22",
       "error": ""
     },
     {
       "name": "标普500",
       "ticker": "^GSPC",
-      "open": 7345.25,
-      "close": 7349.16,
-      "high": 7366.67,
-      "low": 7316.62,
-      "change_pct": 0.66,
-      "change_5d": 5.22,
-      "change_mtd": -0.74,
-      "date": "2026-12-21",
+      "open": NaN,
+      "close": NaN,
+      "high": NaN,
+      "low": NaN,
+      "change_pct": NaN,
+      "change_5d": NaN,
+      "change_mtd": NaN,
+      "date": "2026-12-22",
       "error": ""
     },
     {
       "name": "道琼斯工业指数",
       "ticker": "^DJI",
-      "open": 49717.33,
-      "close": 49799.83,
-      "high": 49931.82,
-      "low": 49654.39,
-      "change_pct": 0.45,
-      "change_5d": 2.68,
-      "change_mtd": -2.23,
-      "date": "2026-12-21",
+      "open": NaN,
+      "close": NaN,
+      "high": NaN,
+      "low": NaN,
+      "change_pct": NaN,
+      "change_5d": NaN,
+      "change_mtd": NaN,
+      "date": "2026-12-22",
       "error": ""
     }
   ],
   "top_news": [
     {
-      "title": "Gold hits near three-week low; US inflation data in focus - Reuters",
-      "summary": "Gold hits near three-week low; US inflation data in focus  Reuters",
+      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
+      "summary": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters  Reuters",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters",
-      "summary": "Inflation, AI and debt will test central bankers' mettle in 2027  Reuters",
+      "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill - Reuters",
+      "summary": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill ",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks - Reuters",
-      "summary": "Oil prices inch down as rising supply in Middle East offsets shipping risks  Reu",
+      "title": "Stocks stumble as sweeping US chip curbs rattle sentiment - Reuters",
+      "summary": "Stocks stumble as sweeping US chip curbs rattle sentiment  Reuters",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     }
   ],
   "market_overview": {
-    "advancers": 3,
+    "advancers": 0,
     "decliners": 0,
-    "sentiment": "整体市场情绪偏积极。"
+    "sentiment": "市场涨跌互现，表现分化。"
   },
   "sources": [
     "Yahoo Finance",
