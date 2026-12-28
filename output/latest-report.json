@@ -1,7 +1,7 @@
 {
   "title": "每日美股市场晨报",
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T07:20:38",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T07:40:49",
   "indices": [
     {
       "name": "纳斯达克100",
@@ -45,20 +45,20 @@
   ],
   "top_news": [
     {
-      "title": "Asian stocks drop on concern over US chip curbs: Markets Wrap",
-      "summary": "In other markets, oil steadied after five days of gains as a rise in attacks on ",
+      "title": "Trump won't sign China AI chip bill but will let it become law - Reuters",
+      "summary": "Trump won't sign China AI chip bill but will let it become law  Reuters",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-      "summary": "Stocks get Christmas boost from US-China trade truce, dollar firm  Reuters",
+      "title": "Stocks falter on chip worries; yen hits five-month low - Reuters",
+      "summary": "Stocks falter on chip worries; yen hits five-month low  Reuters",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Wall Street gains, oil dips after US inflation report - Reuters",
-      "summary": "Wall Street gains, oil dips after US inflation report  Reuters",
+      "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Reuters",
+      "summary": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks  Reuter",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     }
