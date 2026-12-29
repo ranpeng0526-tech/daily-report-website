@@ -1,72 +1,72 @@
 {
   "title": "每日美股市场晨报",
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T07:40:49",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T07:52:13",
   "indices": [
     {
       "name": "纳斯达克100",
       "ticker": "^NDX",
-      "open": 27945.75,
-      "close": 28003.51,
-      "high": 28118.45,
-      "low": 27938.34,
-      "change_pct": 0.5,
-      "change_5d": 2.18,
-      "change_mtd": 1.74,
-      "date": "2026-12-24",
+      "open": 27814.03,
+      "close": 27924.63,
+      "high": 27949.28,
+      "low": 27651.71,
+      "change_pct": -0.28,
+      "change_5d": 0.35,
+      "change_mtd": 1.46,
+      "date": "2026-12-28",
       "error": ""
     },
     {
       "name": "标普500",
       "ticker": "^GSPC",
-      "open": 7396.35,
-      "close": 7430.93,
-      "high": 7436.59,
-      "low": 7393.87,
-      "change_pct": 0.71,
-      "change_5d": 3.26,
-      "change_mtd": 0.36,
-      "date": "2026-12-24",
+      "open": 7395.0,
+      "close": 7418.97,
+      "high": 7422.55,
+      "low": 7379.1,
+      "change_pct": -0.16,
+      "change_5d": 1.61,
+      "change_mtd": 0.2,
+      "date": "2026-12-28",
       "error": ""
     },
     {
       "name": "道琼斯工业指数",
       "ticker": "^DJI",
-      "open": 50234.93,
-      "close": 50539.15,
-      "high": 50554.51,
-      "low": 50223.47,
-      "change_pct": 0.86,
-      "change_5d": 3.2,
-      "change_mtd": -0.78,
-      "date": "2026-12-24",
+      "open": 50455.94,
+      "close": 50481.92,
+      "high": 50549.64,
+      "low": 50309.73,
+      "change_pct": -0.11,
+      "change_5d": 1.83,
+      "change_mtd": -0.89,
+      "date": "2026-12-28",
       "error": ""
     }
   ],
   "top_news": [
     {
-      "title": "Trump won't sign China AI chip bill but will let it become law - Reuters",
-      "summary": "Trump won't sign China AI chip bill but will let it become law  Reuters",
+      "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
+      "summary": "Trump faces mounting questions over Cuba strikes as US weighs next steps  Reuter",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Stocks falter on chip worries; yen hits five-month low - Reuters",
-      "summary": "Stocks falter on chip worries; yen hits five-month low  Reuters",
+      "title": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
+      "summary": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba  Reute",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     },
     {
-      "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Reuters",
-      "summary": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks  Reuter",
+      "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+      "summary": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havan",
       "impact": "未知",
       "reason": "AI 分析暂不可用，请手动运行"
     }
   ],
   "market_overview": {
-    "advancers": 3,
-    "decliners": 0,
-    "sentiment": "整体市场情绪偏积极。"
+    "advancers": 0,
+    "decliners": 3,
+    "sentiment": "整体市场情绪偏谨慎。"
   },
   "sources": [
     "Yahoo Finance",
